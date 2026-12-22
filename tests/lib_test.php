@@ -16,6 +16,7 @@
 
 namespace enrol_domain;
 
+#[\PHPUnit\Framework\Attributes\CoversClass(\enrol_domain_plugin::class)]
 /**
  * Tests for email domain self enrolment.
  *
